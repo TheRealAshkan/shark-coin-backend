@@ -1,0 +1,18 @@
+meta {
+  name: add
+  type: http
+  seq: 3
+}
+
+post {
+  url: https://flappy-shark-backend.vercel.app/api/leaderboard
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "nickname": "sfsdfsdgsgwe",
+    "score": 340
+  }
+}
